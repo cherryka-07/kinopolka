@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кинополка — фильмы и сериалы</title>
+  <link rel="stylesheet" href="/style.css?v=8">
+  <script type="module" src="/app.js?v=8"></script>
+</head>
+<body>
+  <header class="site-header"><div class="shell"><a class="brand" href="/">Фильмы и сериалы</a></div></header>
+  <main class="shell">
+    <section id="catalog">
+      <div class="intro">
+        <h1>Кинополка</h1>
+        <p>Каталог Иви, PREMIER и КИОН</p>
+        <form id="filters" role="search" action="/" method="get">
+          <label class="sr-only" for="query">Поиск по названию</label>
+          <input id="query" name="q" type="search" placeholder="Поиск по названию" maxlength="200">
+          <button type="submit">Найти</button>
+          <label class="sr-only" for="kind">Тип</label>
+          <select id="kind" name="kind"><option value="">Все типы</option><option value="movie">Фильмы</option><option value="series">Сериалы</option></select>
+          <label class="sr-only" for="source">Источник</label>
+          <select id="source" name="source"><option value="">Все источники</option></select>
+        </form>
+      </div>
+      <div id="sources" class="sources" aria-label="Количество записей по источникам"></div>
+      <p id="status" role="status"></p>
+      <div id="results" class="grid"></div>
+      <nav id="pagination" class="pagination" aria-label="Страницы каталога"></nav>
+    </section>
+    <section id="detail" hidden></section>
+  </main>
+</body>
+</html>
